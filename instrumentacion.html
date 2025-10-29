@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=	, initial-scale=1.0">
+	<title>Sistema Integral ISC || TESCI</title>
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css">
+  <link rel="stylesheet" href="css/style.css">
+
+ 
+</head>
+
+
+<header>
+
+  <nav>
+    <div class="wrapper">
+      <div class="logo"><a href="#">ISC || TESCI</a></div>
+      <input type="radio" name="slider" id="menu-btn">
+      <input type="radio" name="slider" id="close-btn">
+      <ul class="nav-links">
+        <label for="close-btn" class="btn close-btn"><i class="fas fa-times"></i></label>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="plan.html">Plan Estudios</a></li>
+        <li><a href="docentes.html">Docentes</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li>
+          <a href="#" class="desktop-item">Servicios</a>
+          <input type="checkbox" id="showDrop">
+          <label for="showDrop" class="mobile-item">Procesos</label>
+          <ul class="drop-menu">
+            <li><a href="#">S. Social</a></li>
+            <li><a href="#">Residencias</a></li>
+            <li><a href="#">Titulación </a></li>
+            <!--<li><a href="#"> </a></li>-->
+          </ul>
+        </li>
+        <li>
+          <a href="#" class="desktop-item">Proyectos</a>
+          <input type="checkbox" id="showMega">
+          <label for="showMega" class="mobile-item">Mega Menu</label>
+          <div class="mega-box">
+            <div class="content">
+              <div class="row">
+                <img src="img/Logo ISC/logo_tesci1.jpg" alt="img_logo">
+              </div>
+              <div class="row">
+                <header>Instrumentaciones</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+              <div class="row">
+                <header>Productividad</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+              <div class="row">
+                <header>Proyectos</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+
+              <!--<div class="row">
+                <header>S. M&eacute;dico</header>
+                <ul class="mega-links">
+                  <li><a href="#">Site Seal</a></li>
+                  <li><a href="#">VPS Hosting</a></li>
+                  <li><a href="#">Privacy Seal</a></li>
+                  <li><a href="#">Website design</a></li>
+                </ul>
+              </div>-->
+
+            </div>
+          </div>
+        </li>
+        <li><a href="#">Iniciar</a></li>
+      </ul>
+      <label for="menu-btn" class="btn menu-btn"><i class="fas fa-bars"></i></label>
+    </div>
+  </nav>
+
+  
+
+</header> 
+
+<style>
+
+  :root{
+      --accent:#0d6efd;
+      --bg:#f8f9fa;
+      --card:#ffffff;
+      --text:#212529;
+      --muted:#6c757d;
+      --gap:12px;
+      --max-width:1100px;
+      --radius:8px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:var(--text);
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    .container{
+      max-width:var(--max-width);
+      margin:20px auto;
+      padding:16px;
+    }
+
+    /* Header */
+    header.site-header{
+      background:linear-gradient(90deg,#fff 0 65%, #f1f5ff 100%);
+      padding:14px 0;
+      border-radius:var(--radius);
+      box-shadow:0 1px 4px rgba(0,0,0,0.04);
+      margin-bottom:16px;
+    }
+    .header-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+    }
+    .logo-wrap{
+      width:140px;
+      min-width:110px;
+      text-align:center;
+    }
+    .logo-wrap img{
+      width:100%;
+      height:auto;
+      max-height:70px;
+      object-fit:contain;
+      display:block;
+      border-radius:6px;
+      background:#fff;
+      padding:4px;
+      border:1px solid rgba(0,0,0,0.06);
+    }
+    .logo-control{
+      margin-top:6px;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    /* Title center */
+    .title-block{
+      text-align:center;
+      flex:1;
+      padding:0 12px;
+    }
+    .title-block .line1{ font-weight:700; font-size:1.05rem; }
+    .title-block .line2{ margin-top:6px; font-size:0.95rem; color:var(--muted); }
+    .title-block .code{ margin-top:8px; font-weight:700; font-size:0.95rem; }
+
+    /* Form card */
+    .card{
+      background:var(--card);
+      padding:16px;
+      border-radius:var(--radius);
+      box-shadow:0 1px 6px rgba(0,0,0,0.04);
+    }
+
+    /* Grid 4x5 */
+    .grid-4x5{
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:var(--gap);
+      align-items:start;
+    }
+    .grid-header{
+      display:grid;
+      grid-template-columns: repeat(4,1fr);
+      gap:var(--gap);
+      margin-bottom:6px;
+      font-weight:700;
+    }
+    .cell{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+    }
+    label{
+      font-size:0.87rem;
+      color:var(--muted);
+    }
+    input[type="text"], input[type="number"], input[type="date"], select, textarea{
+      width:100%;
+      padding:8px 10px;
+      border:1px solid rgba(0,0,0,0.12);
+      border-radius:6px;
+      background:#fff;
+      font-size:0.95rem;
+      color:var(--text);
+    }
+    textarea{ resize:vertical; min-height:54px; max-height:200px; padding-top:8px; }
+    .small-row{ display:flex; gap:8px; align-items:center; }
+    .small-row > *{ flex:1; }
+
+    /* Per-row small textareas for col4 */
+    .col4-textarea{ min-height:48px; }
+
+    /* Section blocks below table */
+    .section-title{ font-weight:700; margin-top:14px; margin-bottom:6px; }
+    .big-textarea{ min-height:120px; }
+
+    /* Objetivos / checkboxes */
+    .attr-grid{ display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+    .attr-grid label{ display:flex; gap:6px; align-items:center; font-weight:500; cursor:pointer; background:#f1f3f5; padding:8px 10px; border-radius:6px; font-size:0.95rem; }
+
+    /* Footer */
+    footer.site-footer{
+      margin-top:18px;
+      padding:10px 12px;
+      border-radius:var(--radius);
+      background:linear-gradient(180deg,#fff 0 60%, #f1f5ff 100%);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      font-size:0.9rem;
+      color:var(--muted);
+    }
+    .footer-logos{ display:flex; gap:12px; align-items:center; }
+    .footer-logos img{ width:90px; max-height:50px; object-fit:contain; background:#fff; padding:4px; border-radius:6px; border:1px solid rgba(0,0,0,0.06); }
+
+    /* Responsive behavior */
+    @media (max-width:900px){
+      .header-row{ flex-direction:column; align-items:center; text-align:center; gap:10px; }
+      .title-block{ order:3 }
+      .logo-wrap{ display:flex; justify-content:center; gap:10px; width:100%; max-width:300px; }
+      .grid-4x5{ grid-template-columns: repeat(2, 1fr); }
+      .grid-header{ grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width:560px){
+      .grid-4x5{ grid-template-columns: 1fr; }
+      .grid-header{ grid-template-columns: 1fr; }
+      .logo-wrap{ width:120px; }
+    }
+
+    /* Accessibility focus */
+    input:focus, select:focus, textarea:focus { outline:2px solid rgba(13,110,253,0.18); outline-offset:2px; }
+
+    /* Tiny helpers */
+    .muted{ color:var(--muted); font-size:0.9rem; }
+    .flex-row{ display:flex; gap:10px; align-items:center; }
+    .btn { display:inline-block; padding:8px 12px; border-radius:6px; border:1px solid rgba(0,0,0,0.08); background:#fff; cursor:pointer; font-weight:600; }
+
+</style>
+ 
+
+<!-- Fin contenido-->
+
+<br><br>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="site-header card" role="banner" aria-label="Encabezado institucional">
+      <div class="header-row">
+        <!-- Logo izquierdo -->
+        <div class="logo-wrap" aria-hidden="false">
+          <img id="logo-left" src="logo-izquierdo-placeholder.png" alt="Logo institucional izquierdo (reemplazar)">
+          <div class="logo-control">
+            <label for="file-logo-left" class="muted">Seleccionar logo</label><br/>
+            <input id="file-logo-left" name="file-logo-left" type="file" accept="image/*" aria-label="Seleccionar logo izquierdo">
+          </div>
+        </div>
+
+        <!-- TÍTULOS CENTRADOS -->
+        <div class="title-block" role="text">
+          <div class="line1">Dirección Académica</div>
+          <div class="line2">Instrumentación didáctica para la formación y desarrollo de competencias profesionales</div>
+          <div class="code">FO-205P11000-44</div>
+        </div>
+
+        <!-- Logo derecho -->
+        <div class="logo-wrap" aria-hidden="false">
+          <img id="logo-right" src="logo-derecho-placeholder.png" alt="Logo institucional derecho (reemplazar)">
+          <div class="logo-control">
+            <label for="file-logo-right" class="muted">Seleccionar logo</label><br/>
+            <input id="file-logo-right" name="file-logo-right" type="file" accept="image/*" aria-label="Seleccionar logo derecho">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FORMULARIO / CONTENIDO PRINCIPAL -->
+    <main>
+      <form class="card" action="#" method="post" novalidate aria-label="Formulario de instrumentación didáctica">
+
+        <!-- Grid headers (visual) -->
+        <div class="grid-header" aria-hidden="true">
+          <div>Datos</div>
+          <div>Selección</div>
+          <div>Información adicional</div>
+          <div>Observaciones</div>
+        </div>
+
+        <!-- 4 columnas x 5 filas -->
+        <div class="grid-4x5" role="group" aria-label="Tabla de datos principales">
+          <!-- Row 1 -->
+          <div class="cell">
+            <label for="division">División</label>
+            <input id="division" name="division" type="text" placeholder="Ej. Ingeniería" required>
+          </div>
+          <div class="cell">
+            <label for="sel-row1" class="muted">Seleccionar</label>
+            <select id="sel-row1" name="sel-row1" aria-label="Seleccione opción fila 1">
+              <option value="">-- Seleccione --</option>
+              <option value="op1">Opción 1</option>
+              <option value="op2">Opción 2</option>
+            </select>
+          </div>
+          <div class="cell">
+            <label for="nombre-docente">Nombre docente</label>
+            <input id="nombre-docente" name="nombre-docente" type="text" placeholder="Apellido, Nombre" required>
+          </div>
+          <div class="cell">
+            <label for="obs1">Observaciones</label>
+            <textarea id="obs1" name="obs1" class="col4-textarea" placeholder="Observaciones cortas..."></textarea>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="cell">
+            <label for="asignatura">Asignatura</label>
+            <input id="asignatura" name="asignatura" type="text" placeholder="Nombre de la asignatura" required>
+          </div>
+          <div class="cell">
+            <label for="sel-row2" class="muted">Seleccionar</label>
+            <select id="sel-row2" name="sel-row2" aria-label="Seleccione opción fila 2">
+              <option value="">-- Seleccione --</option>
+              <option value="teoria">Teoría</option>
+              <option value="practica">Práctica</option>
+            </select>
+          </div>
+          <div class="cell">
+            <label for="plan-estudios">Plan de estudios</label>
+            <input id="plan-estudios" name="plan-estudios" type="text" placeholder="Nombre / año del plan">
+          </div>
+          <div class="cell">
+            <label for="obs2">Observaciones</label>
+            <textarea id="obs2" name="obs2" class="col4-textarea" placeholder="Observaciones cortas..."></textarea>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="cell">
+            <label for="clave">Clave de la asignatura</label>
+            <input id="clave" name="clave" type="text" placeholder="Clave" required>
+          </div>
+          <div class="cell">
+            <label for="sel-row3" class="muted">Seleccionar</label>
+            <select id="sel-row3" name="sel-row3" aria-label="Seleccione opción fila 3">
+              <option value="">-- Seleccione --</option>
+              <option value="obligatoria">Obligatoria</option>
+              <option value="optativa">Optativa</option>
+            </select>
+          </div>
+          <div class="cell">
+            <label for="fecha-elab">Fecha de elaboración</label>
+            <input id="fecha-elab" name="fecha-elab" type="date" required>
+          </div>
+          <div class="cell">
+            <label for="obs3">Observaciones</label>
+            <textarea id="obs3" name="obs3" class="col4-textarea" placeholder="Observaciones cortas..."></textarea>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="cell">
+            <label>Periodo / Grupo</label>
+            <div class="small-row" role="group" aria-label="Periodo y grupo">
+              <input id="periodo" name="periodo" type="text" placeholder="Ej. 2025-1" aria-label="Periodo" required>
+              <input id="grupo" name="grupo" type="text" placeholder="Grupo" aria-label="Grupo">
+            </div>
+          </div>
+          <div class="cell">
+            <label for="sel-row4" class="muted">Seleccionar</label>
+            <select id="sel-row4" name="sel-row4" aria-label="Seleccione opción fila 4">
+              <option value="">-- Seleccione --</option>
+              <option value="matutino">Matutino</option>
+              <option value="vespertino">Vespertino</option>
+            </select>
+          </div>
+          <div class="cell">
+            <label for="horas-semestre">Horas semestre</label>
+            <input id="horas-semestre" name="horas-semestre" type="number" min="0" step="1" placeholder="Horas/semestre">
+          </div>
+          <div class="cell">
+            <label for="obs4">Observaciones</label>
+            <textarea id="obs4" name="obs4" class="col4-textarea" placeholder="Observaciones cortas..."></textarea>
+          </div>
+
+          <!-- Row 5 -->
+          <div class="cell">
+            <label for="horas-tp">Horas teóricas / prácticas</label>
+            <div class="small-row">
+              <input id="horas-teoricas" name="horas-teoricas" type="number" min="0" step="1" placeholder="Teóricas" aria-label="Horas teóricas">
+              <input id="horas-practicas" name="horas-practicas" type="number" min="0" step="1" placeholder="Prácticas" aria-label="Horas prácticas">
+            </div>
+          </div>
+          <div class="cell">
+            <label for="sel-row5" class="muted">Seleccionar</label>
+            <select id="sel-row5" name="sel-row5" aria-label="Seleccione opción fila 5">
+              <option value="">-- Seleccione --</option>
+              <option value="semestre1">Semestre 1</option>
+              <option value="semestre2">Semestre 2</option>
+            </select>
+          </div>
+          <div class="cell">
+            <label for="creditos">Créditos</label>
+            <input id="creditos" name="creditos" type="number" min="0" step="0.5" placeholder="Créditos">
+          </div>
+          <div class="cell">
+            <label for="obs5">Observaciones</label>
+            <textarea id="obs5" name="obs5" class="col4-textarea" placeholder="Observaciones cortas..."></textarea>
+          </div>
+        </div>
+
+        <!-- Secciones grandes -->
+        <div>
+          <div class="section-title">Caracterización de la asignatura</div>
+          <textarea id="caracterizacion" name="caracterizacion" class="big-textarea" placeholder="Describe la caracterización de la asignatura..." required></textarea>
+        </div>
+
+        <div>
+          <div class="section-title">Intención didáctica</div>
+          <textarea id="intencion" name="intencion" class="big-textarea" placeholder="Describe la intención didáctica..." required></textarea>
+        </div>
+
+        <div>
+          <div class="section-title">Competencia de la asignatura</div>
+          <textarea id="competencia" name="competencia" class="big-textarea" placeholder="Redacta la competencia principal de la asignatura..." required></textarea>
+        </div>
+
+        <div>
+          <div class="section-title">Objetivos / Atributo de egreso</div>
+          <div class="muted">Selecciona los atributos de egreso aplicables:</div>
+          <div class="attr-grid" role="group" aria-label="Atributos de egreso">
+            <label><input type="checkbox" name="atributo[]" value="analitico">Analítico</label>
+            <label><input type="checkbox" name="atributo[]" value="critico">Crítico</label>
+            <label><input type="checkbox" name="atributo[]" value="innovador">Innovador</label>
+            <label><input type="checkbox" name="atributo[]" value="trabajo-equipo">Trabajo en equipo</label>
+            <label><input type="checkbox" name="atributo[]" value="etico">Ético</label>
+            <label><input type="checkbox" name="atributo[]" value="comunicacion">Comunicación efectiva</label>
+          </div>
+        </div>
+
+        <!-- Botones de acción -->
+        <div style="margin-top:14px; display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap;">
+          <button type="reset" class="btn" aria-label="Limpiar formulario">Limpiar</button>
+          <button type="submit" class="btn" aria-label="Enviar formulario">Guardar / Exportar</button>
+        </div>
+
+      </form>
+    </main>
+
+
+<!--footer-->
+
+<footer class="bg-primary text-white py-4 mt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Sección 1: Logotipo -->
+      <div class="col-md-4 mb-3 mb-md-0 d-flex flex-column align-items-center align-items-md-start">
+        <img src="img/logo-isc.png" alt="Logotipo ISC" width="100" class="mb-2">
+        <p class="mb-0">Ingeniería en Sistemas Computacionales</p>
+      </div>
+
+      <!-- Sección 2: Enlaces de navegación -->
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="text-uppercase mb-3">Navegación</h5>
+        <ul class="list-unstyled">
+          <li><a href="#inicio" class="text-white text-decoration-none">Inicio</a></li>
+          <li><a href="#oferta" class="text-white text-decoration-none">Oferta Académica</a></li>
+          <li><a href="#galeria" class="text-white text-decoration-none">Galería</a></li>
+          <li><a href="#contacto" class="text-white text-decoration-none">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Sección 3: Redes sociales y derechos -->
+      <div class="col-md-4 text-center text-md-start">
+        <h5 class="text-uppercase mb-3">Síguenos</h5>
+        <a href="#" class="text-white me-2 text-decoration-none">Facebook</a>
+        <a href="#" class="text-white me-2 text-decoration-none">Instagram</a>
+        <a href="#" class="text-white text-decoration-none">YouTube</a>
+        <p class="mt-3 mb-0">&copy; 2025 ISC || TESCI || Docente y alumnos desarrolladores. All rights reserved.</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+<!-- fin footer-->
+
+
+
+
+
+
+  <!-- jQuery -->
+
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script type="javascript"></script>
+  <script scr="js/bootstrap.bundle.min.js"></script> 
+
+
+
+</body>
+</html>
+

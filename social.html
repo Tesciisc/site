@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=	, initial-scale=1.0">
+	<title>Sistema Integral ISC || TESCI</title>
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css">
+  <link rel="stylesheet" href="css/style.css">
+
+ 
+</head>
+
+
+<header>
+
+  <nav>
+    <div class="wrapper">
+      <div class="logo"><a href="#">ISC || TESCI</a></div>
+      <input type="radio" name="slider" id="menu-btn">
+      <input type="radio" name="slider" id="close-btn">
+      <ul class="nav-links">
+        <label for="close-btn" class="btn close-btn"><i class="fas fa-times"></i></label>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="plan.html">Plan Estudios</a></li>
+        <li><a href="docentes.html">Docentes</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li>
+          <a href="#" class="desktop-item">Servicios</a>
+          <input type="checkbox" id="showDrop">
+          <label for="showDrop" class="mobile-item">Procesos</label>
+          <ul class="drop-menu">
+            <li><a href="#">S. Social</a></li>
+            <li><a href="#">Residencias</a></li>
+            <li><a href="#">Titulación </a></li>
+            <!--<li><a href="#"> </a></li>-->
+          </ul>
+        </li>
+        <li>
+          <a href="#" class="desktop-item">Proyectos</a>
+          <input type="checkbox" id="showMega">
+          <label for="showMega" class="mobile-item">Mega Menu</label>
+          <div class="mega-box">
+            <div class="content">
+              <div class="row">
+                <img src="img/Logo ISC/logo_tesci1.jpg" alt="img_logo">
+              </div>
+              <div class="row">
+                <header>Instrumentaciones</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+              <div class="row">
+                <header>Productividad</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+              <div class="row">
+                <header>Proyectos</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+
+              <!--<div class="row">
+                <header>S. M&eacute;dico</header>
+                <ul class="mega-links">
+                  <li><a href="#">Site Seal</a></li>
+                  <li><a href="#">VPS Hosting</a></li>
+                  <li><a href="#">Privacy Seal</a></li>
+                  <li><a href="#">Website design</a></li>
+                </ul>
+              </div>-->
+
+            </div>
+          </div>
+        </li>
+        <li><a href="#">Iniciar</a></li>
+      </ul>
+      <label for="menu-btn" class="btn menu-btn"><i class="fas fa-bars"></i></label>
+    </div>
+  </nav>
+
+  
+
+</header> 
+
+<style>
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    :root {
+      --color-principal: #1d4e89;
+      --color-secundario: #2b6cb0;
+      --color-fondo: #f7fafc;
+      --color-texto: #2d3748;
+      --color-exito: #38a169;
+      --color-error: #e53e3e;
+      --color-claro: #edf2f7;
+      --color-destacado: #e6fffa;
+      --color-borde-destacado: #319795;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: var(--color-fondo);
+      color: var(--color-texto);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2, h3 {
+      color: var(--color-principal);
+      border-bottom: 2px solid var(--color-secundario);
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      text-align: left;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 25px;
+      justify-content: center;
+    }
+
+    .tab-button {
+      background: var(--color-claro);
+      border: none;
+      padding: 12px 20px;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: background-color 0.3s, color 0.3s, transform 0.2s;
+      font-weight: 600;
+      color: var(--color-principal);
+      font-size: 0.9rem;
+    }
+
+    .tab-button:hover {
+      background: var(--color-secundario);
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .tab-button.active {
+      background: var(--color-principal);
+      color: white;
+    }
+
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Prefijos para compatibilidad con navegadores */
+    @-webkit-keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @-moz-keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    th, td {
+      border: 1px solid var(--color-claro);
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--color-principal);
+      color: white;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background-color: var(--color-fondo);
+    }
+
+    .center-text {
+      text-align: center;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      font-size: 1rem;
+      border: 1px solid var(--color-claro);
+      border-radius: 8px;
+      margin: 10px 0;
+      transition: border-color 0.3s;
+    }
+
+    input[type="text"]:focus {
+      outline: none;
+      border-color: var(--color-secundario);
+      box-shadow: 0 0 5px rgba(43, 108, 176, 0.3);
+    }
+
+    button.validate, button.clear, button.pdf, button.back-to-top {
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      margin: 10px 5px 0 0;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button.validate {
+      background-color: var(--color-exito);
+      color: white;
+    }
+
+    button.validate:hover {
+      background-color: #2f855a;
+      transform: scale(1.05);
+    }
+
+    button.clear {
+      background-color: var(--color-error);
+      color: white;
+    }
+
+    button.clear:hover {
+      background-color: #c53030;
+      transform: scale(1.05);
+    }
+
+    button.pdf {
+      background-color: var(--color-secundario);
+      color: white;
+    }
+
+    button.pdf:hover {
+      background-color: var(--color-principal);
+      transform: scale(1.05);
+    }
+
+    button.back-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: var(--color-principal);
+      color: white;
+      display: none;
+      z-index: 1000;
+      padding: 10px 15px;
+      font-size: 0.9rem;
+    }
+
+    button.back-to-top:hover {
+      background-color: var(--color-secundario);
+      transform: scale(1.05);
+    }
+
+    details {
+      background-color: var(--color-claro);
+      padding: 15px;
+      border: 1px solid var(--color-secundario);
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+
+    summary {
+      font-weight: 600;
+      color: var(--color-principal);
+      cursor: pointer;
+    }
+
+    summary::before {
+      content: '▶ ';
+      font-size: 0.9rem;
+    }
+
+    details[open] summary::before {
+      content: '▼ ';
+    }
+
+    .item {
+      margin-bottom: 20px;
+      padding: 10px;
+      border-left: 4px solid var(--color-secundario);
+      background: #f9fafb;
+    }
+
+    .item h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      color: var(--color-principal);
+    }
+
+    .item p {
+      margin: 0;
+      padding: 0 10px;
+    }
+
+    .highlight {
+      background-color: var(--color-destacado);
+      border-left: 4px solid var(--color-borde-destacado);
+      padding: 12px;
+      margin: 10px 0;
+      font-style: italic;
+      border-radius: 4px;
+    }
+
+    .cita {
+      border-left: 5px solid var(--color-principal);
+      background-color: #e6fffa;
+      padding: 15px;
+      margin: 20px 0;
+      font-style: italic;
+      border-radius: 4px;
+    }
+
+    .cita-larga {
+      background-color: #fffaf0;
+      border-left: 5px solid #dd6b20;
+      font-style: normal;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 4px;
+    }
+
+    .cita-larga p {
+      margin: 0;
+      padding-left: 1.27cm;
+      text-align: justify;
+    }
+
+    .bloque {
+      margin-bottom: 25px;
+      background-color: white;
+      border-left: 5px solid var(--color-principal);
+      padding: 15px 20px;
+      border-radius: 4px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .titulo {
+      font-weight: 600;
+      color: var(--color-principal);
+      margin-bottom: 10px;
+    }
+
+    .estructura {
+      margin-bottom: 10px;
+      font-style: italic;
+      color: #4a5568;
+    }
+
+    .ejemplo {
+      background-color: var(--color-destacado);
+      border-left: 5px solid var(--color-borde-destacado);
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      white-space: pre-wrap;
+    }
+
+    .source-group {
+      margin: 20px 0;
+      padding: 15px;
+      background: #f9fafb;
+      border-radius: 8px;
+    }
+
+    .source-group h2 {
+      font-size: 1.4rem;
+      margin-top: 0;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--color-claro);
+      margin: 20px 0;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-content {
+      background: white;
+      max-width: 500px;
+      width: 90%;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+      position: relative;
+    }
+
+    .modal-content h3 {
+      margin: 0 0 15px;
+      font-size: 1.2rem;
+      color: var(--color-principal);
+    }
+
+    .modal-content p {
+      margin: 0 0 15px;
+      line-height: 1.5;
+    }
+
+    .modal-content ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .modal-content .success {
+      color: var(--color-exito);
+      font-weight: 600;
+    }
+
+    .modal-content .error {
+      color: var(--color-error);
+      font-weight: 600;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: var(--color-error);
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    .modal-close:hover {
+      background: #c53030;
+    }
+
+    .reference {
+      margin-left: 30px;
+      text-indent: -30px;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+      }
+      .container {
+        box-shadow: none;
+        padding: 10mm;
+        margin: 0;
+        max-width: 100%;
+      }
+      .tabs, .modal, button.validate, button.clear, button.pdf, button.back-to-top, input[type="text"] {
+        display: none;
+      }
+      .tab-content {
+        display: block !important;
+        margin-bottom: 20mm;
+        page-break-before: auto;
+      }
+      .tab-button {
+        display: none;
+      }
+      .bloque, .item, .highlight, .cita, .cita-larga, .ejemplo {
+        page-break-inside: avoid;
+      }
+      @page {
+        size: A4;
+        margin: 10mm;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 15px;
+      }
+      .tab-button, button.pdf {
+        padding: 10px 15px;
+        font-size: 0.85rem;
+      }
+      input[type="text"] {
+        font-size: 0.9rem;
+      }
+      button.validate, button.clear, button.pdf, button.back-to-top {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+      }
+      .modal-content {
+        width: 95%;
+        padding: 15px;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+      table {
+        font-size: 0.85rem;
+      }
+    }
+
+      
+ </style>
+</head>
+
+<body>
+<!-- Contenido-->
+  <div class="container">
+    <h1>Guía Dinámica del Formato APA (7.ª edición) 📚</h1>
+    <button class="pdf" onclick="window.print()" aria-label="Generar PDF de la guía">Generar PDF</button>
+    <div class="tabs">
+      <button class="tab-button active" data-tab="tab-titulos" aria-label="Ver sección de Títulos">Títulos</button>
+      <button class="tab-button" data-tab="tab-citas" aria-label="Ver sección de Citas en el Texto">Citas</button>
+      <button class="tab-button" data-tab="tab-referencias" aria-label="Ver sección de Referencias">Referencias</button>
+      <button class="tab-button" data-tab="tab-estructura" aria-label="Ver sección de Estructuras">Estructuras</button>
+      <button class="tab-button" data-tab="tab-elementos" aria-label="Ver sección de Elementos Técnicos">Elementos Técnicos</button>
+      <button class="tab-button" data-tab="tab-ejemplo" aria-label="Ver sección de Validador">Validador</button>
+    </div>
+
+    <!-- TÍTULOS -->
+    <div id="tab-titulos" class="tab-content active">
+      <h2>¿Cómo Crear un Título Perfecto? 📝</h2>
+      <p>El título es la primera impresión de tu trabajo. Debe ser <strong>claro, conciso, informativo y preciso</strong>. Se coloca en la portada y, opcionalmente, en el encabezado. ¡Evita ambigüedades y haz que brille!</p>
+
+      <table>
+        <tr><th>Característica ✅</th><th>Requisito</th></tr>
+        <tr><td class="center-text">Claridad</td><td>Indica con precisión el tema principal.</td></tr>
+        <tr><td class="center-text">Concisión</td><td>Entre 10 y 12 palabras.</td></tr>
+        <tr><td class="center-text">Estilo</td><td>Centrado, sin negritas, cursivas ni subrayado.</td></tr>
+        <tr><td class="center-text">Capitalización</td><td>Mayúscula inicial en palabras significativas (Title Case).</td></tr>
+      </table>
+
+      <h3>Ejemplos Correctos ✅</h3>
+      <div class="ejemplo">
+        • La Inclusión Educativa en Niños con Autismo en Primaria<br>
+        • Diseño de una App para Control de Diabetes en Jóvenes<br>
+        • Evaluación de la Violencia Digital en Adolescentes Mexicanos
+      </div>
+
+      <h3>Subtítulos en APA 🖋️</h3>
+      <p>Un subtítulo aclara detalles específicos, como población, lugar o metodología. Se separa del título principal con dos puntos (:).</p>
+      <div class="bloque">
+        <div class="titulo">¿Cuándo usar un subtítulo?</div>
+        <ul>
+          <li>🔍 Aclarar una población específica (ej. estudiantes de primaria).</li>
+          <li>🌍 Indicar un lugar geográfico (ej. Ciudad de México).</li>
+          <li>📊 Enfocar el tipo de metodología (ej. estudio de caso).</li>
+        </ul>
+        <div class="ejemplo">
+          • Estrategias de Lectura Crítica en Bachillerato: Un estudio de caso en el Estado de México<br>
+          • Desarrollo de Habilidades Matemáticas: Aplicación de software educativo en niños de primaria
+        </div>
+      </div>
+
+      <h3>Traducción al Inglés para Repositorios Internacionales 🌐</h3>
+      <p>En universidades bilingües o para publicaciones internacionales, incluye una traducción al inglés en Title Case. Asegúrate de que sea natural, no literal.</p>
+      <div class="ejemplo">
+        <strong>Español:</strong> Desarrollo de Aplicaciones Móviles para la Educación Inclusiva<br>
+        <strong>Inglés:</strong> Development of Mobile Applications for Inclusive Education
+      </div>
+      <div class="highlight">
+        <strong>Consejo:</strong> Mantén la estructura y usa Title Case en inglés. Evita traducciones literales que no suenen naturales.
+      </div>
+
+      <h3>Ejemplos Correctos vs. Incorrectos ❌✅</h3>
+      <table>
+        <tr><th>Correcto</th><th>Incorrecto (y por qué)</th></tr>
+        <tr>
+          <td>La Influencia de las Redes Sociales en Adolescentes Mexicanos</td>
+          <td>la influencia DE LAS REDES SOCIALES en adolescentes MEXICANOS (uso inconsistente de mayúsculas)</td>
+        </tr>
+        <tr>
+          <td>Diseño de una Plataforma Web para el Control de Inventarios</td>
+          <td>diseño de una plataforma web para el control de inventarios. (mayúsculas incorrectas y punto innecesario)</td>
+        </tr>
+      </table>
+
+      <h3>¿Dónde Va el Título en una Tesis?</h3>
+      <div class="item">
+        <h3>1. En la portada (obligatorio)</h3>
+        <p>• Centrado en la parte superior, a 4-6 líneas del margen.</p>
+        <p>• Puede incluir un subtítulo si es necesario.</p>
+      </div>
+      <div class="item">
+        <h3>2. En la primera página del cuerpo (opcional)</h3>
+        <p>• Repetir el título, centrado, antes del contenido.</p>
+      </div>
+      <div class="item">
+        <h3>3. En el encabezado (opcional)</h3>
+        <p>• Título corto (máx. 50 caracteres) en la esquina izquierda superior.</p>
+      </div>
+
+      <h3>Errores Comunes en Títulos y Subtítulos 🚫</h3>
+      <table>
+        <tr><th>Error</th><th>Ejemplo Incorrecto</th><th>Corrección</th></tr>
+        <tr>
+          <td>Uso de comillas</td>
+          <td>“La Inteligencia Artificial en la Educación”</td>
+          <td>Sin comillas</td>
+        </tr>
+        <tr>
+          <td>Uso de todo en mayúsculas</td>
+          <td>LA INTELIGENCIA ARTIFICIAL Y SU IMPACTO</td>
+          <td>Solo palabras importantes con mayúscula inicial</td>
+        </tr>
+        <tr>
+          <td>Uso de punto final</td>
+          <td>… en la Educación.</td>
+          <td>No se usa punto</td>
+        </tr>
+        <tr>
+          <td>Uso de abreviaturas</td>
+          <td>IA en la Educación</td>
+          <td>Inteligencia Artificial en la Educación</td>
+        </tr>
+        <tr>
+          <td>Frases genéricas</td>
+          <td>Proyecto Final</td>
+          <td>Especificar enfoque, población o área</td>
+        </tr>
+      </table>
+
+      <h3>Recomendaciones para Estudiantes, Docentes y Administrativos 🌟</h3>
+      <p>¡Sigue estas reglas para un título profesional!</p>
+      <ul>
+        <li>Evita frases como “Estudio sobre…” o “Investigación acerca de…”.</li>
+        <li>Usa palabras clave para mejorar la visibilidad en repositorios.</li>
+        <li>No excedas 15–16 palabras; usa un subtítulo si necesitas más claridad.</li>
+      </ul>
+    </div>
+
+    <!-- CITAS -->
+    <div id="tab-citas" class="tab-content">
+      <h2>Citas en el Texto 📜</h2>
+      <p>Las citas en el texto son referencias breves dentro del cuerpo de tu trabajo. APA distingue entre <strong>citas</strong> (en el texto) y <strong>referencias</strong> (lista final). ¡Crea citas perfectas con estos ejemplos!</p>
+
+      <h3>Tipos de Citas</h3>
+      <div class="bloque">
+        <div class="titulo">Cita Narrativa ✍️</div>
+        <p>El apellido del autor forma parte de la redacción, dando énfasis al autor.</p>
+        <div class="cita">
+          Según Rodríguez (2020), los datos deben protegerse mediante cifrado.
+        </div>
+        <p><strong>¿Cuándo usarla?</strong> Cuando quieres destacar al autor como parte activa del argumento.</p>
+      </div>
+
+      <div class="bloque">
+        <div class="titulo">Cita Parentética 📌</div>
+        <p>El apellido y año van entre paréntesis al final de la oración, enfocándose en la idea.</p>
+        <div class="cita">
+          La protección de datos debe garantizarse con cifrado (Rodríguez, 2020).
+        </div>
+        <p><strong>¿Cuándo usarla?</strong> Cuando el enfoque está en la idea, no en quién la dijo.</p>
+      </div>
+
+      <div class="bloque">
+        <div class="titulo">Cita Textual Corta (Menos de 40 palabras) 📄</div>
+        <p>Se incorpora en el párrafo, entre comillas, con autor, año y página.</p>
+        <div class="cita">
+          “La ciberseguridad debe ser una prioridad en la educación” (Pérez, 2021, p. 45).
+        </div>
+        <div class="estructura">Formato: “Texto citado” (Apellido, año, p. xx).</div>
+      </div>
+
+      <div class="bloque">
+        <div class="titulo">Cita Textual Larga (Más de 40 palabras) 📚</div>
+        <p>Se escribe en un bloque independiente, sin comillas, con:</p>
+        <ul>
+          <li>📏 Sangría de 1.27 cm (0.5 pulgadas) a la izquierda.</li>
+          <li>✍️ Letra normal, a doble espacio.</li>
+          <li>📖 Página obligatoria si es de fuente impresa o PDF.</li>
+        </ul>
+        <div class="cita-larga">
+          <p>Pérez (2021) afirma:</p>
+          <p>La ciberseguridad representa un desafío constante en las universidades públicas, donde el acceso a redes abiertas expone a los usuarios a diversos riesgos. La educación en línea exige medidas más estrictas de protección de datos. (p. 52)</p>
+        </div>
+      </div>
+
+      <div class="bloque">
+        <div class="titulo">Citas con Múltiples Autores 🤝</div>
+        <p><strong>Dos autores:</strong> Menciona ambos apellidos.</p>
+        <div class="ejemplo">
+          Narrativa: González y Martínez (2022) explican que…<br>
+          Parentética: (González & Martínez, 2022).
+        </div>
+        <p><strong>Tres o más autores:</strong> Usa el primer apellido seguido de "et al." desde la primera cita.</p>
+        <div class="ejemplo">
+          (López et al., 2021)
+        </div>
+      </div>
+
+      <div class="bloque">
+        <div class="titulo">Fuente sin Autor 📖</div>
+        <p>Usa el título en cursiva (si es largo) o entre comillas (si es corto), seguido del año.</p>
+        <div class="ejemplo">
+          ("Guía de ciberseguridad", 2022)
+        </div>
+      </div>
+    </div>
+
+    <!-- REFERENCIAS -->
+    <div id="tab-referencias" class="tab-content">
+      <h2>Referencias 📖</h2>
+      <p>La lista de referencias va al final del trabajo, en una página nueva con el título <strong>Referencias</strong> (centrado, sin negritas). ¡Sigue estas reglas para una lista profesional!</p>
+
+      <div class="item">
+        <h3>Características Generales</h3>
+        <ul>
+          <li>🔤 Orden alfabético por apellido del primer autor.</li>
+          <li>📏 Sangría francesa: primera línea sin sangría, las siguientes con 1.27 cm.</li>
+          <li>📄 Doble espacio, sin espacios adicionales entre entradas.</li>
+          <li>✍️ Sin numeración ni viñetas.</li>
+          <li>🖌️ Fuente: Times New Roman 12, Arial 11 o Calibri 11.</li>
+        </ul>
+        <div class="highlight">
+          Ejemplo visual:<br>
+          Ramírez, L. M., & Soto, J. C. (2023). <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Inteligencia artificial en la educación...
+        </div>
+      </div>
+
+      <h3>Ejemplos de Referencias</h3>
+      <div class="source-group">
+        <h2>Artículos 📝</h2>
+        <div class="bloque">
+          <div class="titulo">Artículo de Revista con DOI</div>
+          <div class="estructura">Estructura: Apellido, A. A., & Apellido, B. B. (Año). Título del artículo. Nombre de la Revista, volumen(número), páginas. https://doi.org/xxxxx</div>
+          <div class="ejemplo reference">
+            Ramírez, L. M., & Soto, J. C. (2023). Inteligencia artificial en la educación. Revista Mexicana de Educación Digital, 14(2), 110–124. https://doi.org/10.1234/remed.2023.01402
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="titulo">Artículo de Revista sin DOI (en línea)</div>
+          <div class="estructura">Estructura: Apellido, A. A. (Año). Título del artículo. Nombre de la Revista, volumen(número), páginas. URL</div>
+          <div class="ejemplo reference">
+            Torres, A. J. (2021). Evaluación de tecnologías en salud mental. Revista de Psicología Clínica, 22(3), 45–55. https://revistapsicoclinica.org/2021/tecnologias-salud
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="titulo">Artículo de Periódico Impreso</div>
+          <div class="estructura">Estructura: Apellido, A. A. (Año, mes día). Título del artículo. Nombre del Periódico, página(s).</div>
+          <div class="ejemplo reference">
+            López, S. (2022, mayo 14). México enfrenta retos en protección de datos. Reforma, p. 4.
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="titulo">Artículo de Periódico en Línea</div>
+          <div class="estructura">Estructura: Apellido, A. A. (Año, mes día). Título del artículo. Nombre del Periódico. URL</div>
+          <div class="ejemplo reference">
+            García, R. (2023, enero 20). Avances en leyes sobre ciberseguridad. El Universal. https://www.eluniversal.com.mx/seguridad/avances-leyes
+          </div>
+        </div>
+      </div>
+
+      <div class="source-group">
+        <h2>Libros 📚</h2>
+        <div class="bloque">
+          <div class="titulo">Libro Impreso</div>
+          <div class="estructura">Estructura: Apellido, A. A. (Año). Título del libro en cursiva. Editorial.</div>
+          <div class="ejemplo reference">
+            Rivas, J. M. (2020). Metodología de la investigación aplicada. McGraw-Hill.
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="titulo">Libro Electrónico (e-book)</div>
+          <div class="estructura">Estructura: Apellido, A. A. (Año). Título del libro en cursiva [e-book]. Editorial. URL</div>
+          <div class="ejemplo reference">
+            Romero, P. (2019). Desarrollo infantil y aprendizaje [e-book]. Trillas. https://trillas.com.mx/libros/ebook-infancia
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="titulo">Capítulo de Libro</div>
+          <div class="estructura">Estructura: Apellido, A. A. (Año). Título del capítulo. En B. B. Apellido (Ed.), Título del libro (pp. xx–xx). Editorial.</div>
+          <div class="ejemplo reference">
+            Vargas, E. (2021). Aprendizaje significativo. En D. Ramírez (Ed.), Teorías del aprendizaje (pp. 75–92). Editorial Manual Moderno.
+          </div>
+        </div>
+      </div>
+
+      <div class="source-group">
+        <h2>Otros 🌐</h2>
+        <div class="bloque">
+          <div class="titulo">Documento sin Fecha</div>
+          <div class="estructura">Estructura: Apellido, A. A. (s.f.). Título del documento. Nombre del sitio web o institución. URL</div>
+          <div class="ejemplo reference">
+            Medina, T. (s.f.). Educación digital para comunidades rurales. Fundación Educación Abierta. https://educacionabierta.org/rural-digital
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="titulo">Página Web</div>
+          <div class="estructura">Estructura: Nombre del autor o institución. (Año o s.f.). Título de la página o artículo. URL</div>
+          <div class="ejemplo reference">
+            Instituto Nacional de Transparencia. (2022). Guía para la protección de datos personales. https://www.inai.org.mx/guias/guia2022.pdf
+          </div>
+        </div>
+        <div class="bloque">
+          <div class="titulo">Tesis en Línea</div>
+          <div class="estructura">Estructura: Apellido, A. A. (Año). Título de la tesis en cursiva [Tesis de maestría/licenciatura, Universidad]. URL</div>
+          <div class="ejemplo reference">
+            Espinoza, C. (2022). Diseño de una app móvil para apoyo psicológico estudiantil [Tesis de licenciatura, UNAM]. https://repositorio.unam.mx/apps-psicologia
+          </div>
+        </div>
+      </div>
+
+      <h3>Errores Comunes para Evitar 🚫</h3>
+      <table>
+        <tr><th>Error</th><th>Corrección</th></tr>
+        <tr><td>Usar "Ibídem", "Op. cit."</td><td>APA no usa abreviaciones latinas. Repite la cita con sus datos.</td></tr>
+        <tr><td>Poner la URL sola en el texto</td><td>Debe ir en la lista de referencias, no en el cuerpo.</td></tr>
+        <tr><td>No incluir la página en citas textuales</td><td>Siempre indica el número de página en citas literales.</td></tr>
+        <tr><td>No poner sangría francesa en referencias</td><td>Todas las referencias deben tener sangría francesa.</td></tr>
+      </table>
+    </div>
+
+    <!-- ESTRUCTURAS -->
+    <div id="tab-estructura" class="tab-content">
+      <h2>Estructuras Específicas 🧱</h2>
+      <p>¡Conoce los formatos exactos para citar fuentes en APA (7.ª edición)!</p>
+      <div class="source-group">
+        <h2>Fuentes Digitales 🌐</h2>
+        <table>
+          <tr><th>Fuente</th><th>Formato APA</th><th>Ejemplo</th></tr>
+          <tr>
+            <td>Sitio web</td>
+            <td>Autor. (Año). <i>Título</i>. URL</td>
+            <td>Organización Mundial de la Salud. (2023). <i>Salud mental en el trabajo</i>. https://www.who.int/es/news-room/fact-sheets/detail/mental-health-at-work</td>
+          </tr>
+          <tr>
+            <td>Periódico en línea</td>
+            <td>Apellido, A. (Año, Mes Día). <i>Título</i>. <i>Nombre del Periódico</i>. URL</td>
+            <td>García, L. (2025, Enero 15). <i>Avances en energías renovables</i>. <i>El País</i>. https://www.elpais.com/energia/2025-01-15/avances-renovables.html</td>
+          </tr>
+          <tr>
+            <td>Artículo de revista en línea</td>
+            <td>Apellido, A. A., & Apellido, B. B. (Año). <i>Título del artículo</i>. <i>Nombre de la Revista, volumen</i>(número), páginas. DOI</td>
+            <td>López, M., & Pérez, J. (2024). <i>Impacto del cambio climático en la biodiversidad</i>. <i>Revista de Ecología, 45</i>(3), 123-135. https://doi.org/10.1000/xyz123</td>
+          </tr>
+          <tr>
+            <td>Post en redes sociales</td>
+            <td>Autor [Nombre de usuario]. (Año, Mes Día). <i>Contenido del post</i> [Descripción]. Plataforma. URL</td>
+            <td>NASA [@NASA]. (2025, Febrero 10). <i>¡Nuevas imágenes del telescopio James Webb!</i> [Post en X]. X. https://x.com/NASA/status/123456789</td>
+          </tr>
+          <tr>
+            <td>Video en línea</td>
+            <td>Autor. (Año, Mes Día). <i>Título del video</i> [Video]. Plataforma. URL</td>
+            <td>National Geographic. (2024, Junio 5). <i>El océano profundo: Misterios revelados</i> [Video]. YouTube. https://www.youtube.com/watch?v=abcdefg</td>
+          </tr>
+        </table>
+      </div>
+      <div class="source-group">
+        <h2>Fuentes Impresas 📚</h2>
+        <table>
+          <tr><th>Fuente</th><th>Formato APA</th><th>Ejemplo</th></tr>
+          <tr>
+            <td>Libro</td>
+            <td>Apellido, A. A. (Año). <i>Título del libro</i>. Editorial.</td>
+            <td>García Márquez, G. (1967). <i>Cien años de soledad</i>. Editorial Sudamericana.</td>
+          </tr>
+          <tr>
+            <td>Capítulo de libro editado</td>
+            <td>Apellido, A. A. (Año). <i>Título del capítulo</i>. En A. A. Editor (Ed.), <i>Título del libro</i> (pp. páginas). Editorial.</td>
+            <td>Sánchez, R. (2020). <i>La inteligencia artificial en la educación</i>. En J. López (Ed.), <i>Tecnologías emergentes</i> (pp. 45-67). Editorial Académica.</td>
+          </tr>
+          <tr>
+            <td>Periódico impreso</td>
+            <td>Apellido, A. (Año, Mes Día). <i>Título</i>. <i>Nombre del Periódico</i>, pp. páginas.</td>
+            <td>Ramírez, C. (2024, Diciembre 1). <i>Nuevas políticas educativas en México</i>. <i>Reforma</i>, pp. A1-A2.</td>
+          </tr>
+          <tr>
+            <td>Artículo de revista impresa</td>
+            <td>Apellido, A. A. (Año). <i>Título del artículo</i>. <i>Nombre de la Revista, volumen</i>(número), páginas.</td>
+            <td>Torres, A. (2023). <i>Efectos del estrés en adolescentes</i>. <i>Psicología Contemporánea, 12</i>(4), 89-102.</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- ELEMENTOS TÉCNICOS -->
+    <div id="tab-elementos" class="tab-content">
+      <h2>Elementos Técnicos ✨</h2>
+      <p>Detalles clave para un formato APA impecable.</p>
+      <table>
+        <tr><th>Elemento</th><th>Formato</th></tr>
+        <tr><td>Fuente</td><td>Times New Roman 12, Arial 11 o Calibri 11</td></tr>
+        <tr><td>Márgenes</td><td>2.54 cm en todos los lados</td></tr>
+        <tr><td>Interlineado</td><td>Doble espacio</td></tr>
+      </table>
+
+      <h3>Encabezado en Formato APA 📑</h3>
+      <div class="bloque">
+        <p>El encabezado es opcional en tesis impresas, pero obligatorio en publicaciones de revistas.</p>
+        <table>
+          <tr><th>Elemento</th><th>Reglas</th></tr>
+          <tr><td>Encabezado de página</td><td>En la esquina superior izquierda</td></tr>
+          <tr><td>Contenido</td><td>Título corto (máx. 50 caracteres) en mayúsculas</td></tr>
+          <tr><td>Página</td><td>Número alineado a la derecha</td></tr>
+          <tr><td>Fuente</td><td>Igual al resto del documento</td></tr>
+        </table>
+        <div class="ejemplo">
+          ENCABEZADO DE TESIS 1
+        </div>
+      </div>
+
+      <h3>CITAS Y REFERENCIAS EN APA</h3>
+      <div class="bloque">
+        <div class="titulo">Cita Narrativa ✍️</div>
+        <p>APA distingue entre:</p>
+        <div class="cita">
+          <p>• Citas dentro del texto: lo que escribes en el cuerpo del trabajo.</p>
+          <p>• Referencias: la lista completa de fuentes, al final del trabajo.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VALIDADOR -->
+    <div id="tab-ejemplo" class="tab-content">
+      <h2>Valida tu Referencia APA 🔍</h2>
+      <p>¡Prueba tu referencia y asegúrate de que cumple con APA!</p>
+      <label for="referencia"><strong>Escribe tu referencia:</strong></label>
+      <input type="text" id="referencia" placeholder="Ej: Pérez, J. (2020). Título en cursiva. Editorial.">
+      <br />
+      <button class="validate" onclick="validarAPA()" aria-label="Validar referencia APA">Validar</button>
+      <button class="clear" onclick="limpiarCampo()" aria-label="Limpiar campo de referencia">Limpiar</button>
+
+      <div class="modal" id="validationModal" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal-content">
+          <button class="modal-close" onclick="closeModal()" aria-label="Cerrar ventana de validación">Cerrar</button>
+          <h3 id="modalTitle">Resultado de la Validación</h3>
+          <div id="validationResult"></div>
+        </div>
+      </div>
+
+      <details>
+        <summary>📚 Ejemplos de referencias correctas</summary>
+        <div class="ejemplo">
+          <p><strong>Libro:</strong><br> Pérez, J. (2020). <i>Título del libro</i>. Editorial.</p>
+          <p><strong>Artículo:</strong><br> López, M. (2018). El impacto de las redes. <i>Revista de Comunicación</i>, <i>12</i>(3), 45-60.</p>
+          <p><strong>Sitio Web:</strong><br> Organización Mundial de la Salud. (2021). <i>COVID-19: Datos y cifras</i>. https://www.who.int</p>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <button class="back-to-top" onclick="scrollToTop()" title="Volver arriba" aria-label="Volver al inicio de la página">↑</button>
+
+  <script>
+    const buttons = document.querySelectorAll('.tab-button');
+    const contents = document.querySelectorAll('.tab-content');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        try {
+          buttons.forEach(b => b.classList.remove('active'));
+          contents.forEach(c => c.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById(btn.dataset.tab).classList.add('active');
+        } catch (error) {
+          console.error('Error switching tabs:', error);
+        }
+      });
+    });
+
+    function validarAPA() {
+      try {
+        const input = document.getElementById("referencia").value.trim();
+        const modal = document.getElementById("validationModal");
+        const resultDiv = document.getElementById("validationResult");
+
+        if (input === "") {
+          resultDiv.innerHTML = '<p class="error">❌ Por favor, escribe una referencia para validar.</p>';
+          modal.style.display = "flex";
+          return;
+        }
+
+        // Nota: Esta es una validación simplificada. Para casos complejos (múltiples autores, DOIs, etc.), considera usar una biblioteca de validación APA.
+        let errors = [];
+        if (!/^[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚÑ\s-]*(,\s*[A-Z]\.)+/.test(input)) {
+          errors.push("El apellido del autor debe ir primero, seguido de coma e inicial(es) con punto (ej. Pérez, J.).");
+        }
+        if (!/\(\d{4}\)/.test(input)) {
+          errors.push("El año debe ir entre paréntesis después de la inicial del autor (ej. (2020)).");
+        }
+        if (!/\(\d{4}\)\./.test(input)) {
+          errors.push("Debe incluir un punto después del año (ej. (2020).).");
+        }
+        if (!/\.\s*[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚÑ\s]*/.test(input)) {
+          errors.push("El título debe comenzar con una palabra significativa después del año (sin cursivas en el validador).");
+        }
+        if (!/(\.\s*[A-Z][A-Za-z\s]+|\.\s*https?:\/\/)/.test(input)) {
+          errors.push("Debe incluir una editorial (para libros) o una URL válida (para sitios web) al final.");
+        }
+
+        if (errors.length === 0) {
+          resultDiv.innerHTML = '<p class="success">✅ ¡Tu referencia parece estar bien estructurada!</p>';
+        } else {
+          resultDiv.innerHTML = '<p class="error">❌ La referencia no cumple con el formato básico APA:</p><ul>' + 
+            errors.map(error => `<li>${error}</li>`).join('') + '</ul>';
+        }
+        modal.style.display = "flex";
+      } catch (error) {
+        console.error('Error validating APA:', error);
+      }
+    }
+
+    function limpiarCampo() {
+      try {
+        const campo = document.getElementById("referencia");
+        campo.value = "";
+        campo.focus();
+        closeModal();
+      } catch (error) {
+        console.error('Error clearing field:', error);
+      }
+    }
+
+    function closeModal() {
+      try {
+        const modal = document.getElementById("validationModal");
+        modal.style.display = "none";
+      } catch (error) {
+        console.error('Error closing modal:', error);
+      }
+    }
+
+    function scrollToTop() {
+      try {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      } catch (error) {
+        console.error('Error scrolling to top:', error);
+      }
+    }
+
+    window.addEventListener('scroll', () => {
+      try {
+        const backToTopButton = document.querySelector('.back-to-top');
+        if (window.scrollY > 100) {
+          backToTopButton.style.display = 'block';
+        } else {
+          backToTopButton.style.display = 'none';
+        }
+      } catch (error) {
+        console.error('Error in scroll event:', error);
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closeModal();
+      }
+    });
+  </script>
+
+<!-- Fin contenido-->
+
+
+<!--footer-->
+
+<footer class="bg-primary text-white py-4 mt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Sección 1: Logotipo -->
+      <div class="col-md-4 mb-3 mb-md-0 d-flex flex-column align-items-center align-items-md-start">
+        <img src="img/logo-isc.png" alt="Logotipo ISC" width="100" class="mb-2">
+        <p class="mb-0">Ingeniería en Sistemas Computacionales</p>
+      </div>
+
+      <!-- Sección 2: Enlaces de navegación -->
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="text-uppercase mb-3">Navegación</h5>
+        <ul class="list-unstyled">
+          <li><a href="#inicio" class="text-white text-decoration-none">Inicio</a></li>
+          <li><a href="#oferta" class="text-white text-decoration-none">Oferta Académica</a></li>
+          <li><a href="#galeria" class="text-white text-decoration-none">Galería</a></li>
+          <li><a href="#contacto" class="text-white text-decoration-none">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Sección 3: Redes sociales y derechos -->
+      <div class="col-md-4 text-center text-md-start">
+        <h5 class="text-uppercase mb-3">Síguenos</h5>
+        <a href="#" class="text-white me-2 text-decoration-none"><i class="fab fa-facebook"></i>
+ Facebook</a>
+        <a href="#" class="text-white me-2 text-decoration-none"><i class="fab fa-instagram"></i>
+ Instagram</a>
+        <a href="#" class="text-white text-decoration-none"><i class="fab fa-youtube"></i> YouTube</a>
+        <p class="mt-3 mb-0">&copy; 2025 ISC || TESCI || Docente y alumnos desarrolladores. All rights reserved.</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+<!-- fin footer-->
+
+
+
+
+
+
+  <!-- jQuery -->
+
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script type="javascript"></script>
+  <script scr="js/bootstrap.bundle.min.js"></script> 
+
+
+
+</body>
+</html>
+

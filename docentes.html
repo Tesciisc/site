@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=	, initial-scale=1.0">
+	<title>Sistema Integral ISC Docentes || TESCI</title>
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css">
+  <link rel="stylesheet" href="css/style.css">
+
+ 
+</head>
+
+
+<header>
+
+  <nav>
+    <div class="wrapper">
+      <div class="logo"><a href="#">ISC || TESCI</a></div>
+      <input type="radio" name="slider" id="menu-btn">
+      <input type="radio" name="slider" id="close-btn">
+      <ul class="nav-links">
+        <label for="close-btn" class="btn close-btn"><i class="fas fa-times"></i></label>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="plan.html">Plan Estudios</a></li>
+        <li><a href="docentes.html">Docentes</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li>
+          <a href="#" class="desktop-item">Servicios</a>
+          <input type="checkbox" id="showDrop">
+          <label for="showDrop" class="mobile-item">Procesos</label>
+          <ul class="drop-menu">
+            <li><a href="ssocial.html">S. Social</a></li>
+            <li><a href="resindecias.html">Residencias</a></li>
+            <li><a href="titulacion.html">Titulaci&oacute;n </a></li>
+            <!--<li><a href="#"> </a></li>-->
+          </ul>
+        </li>
+        <!--
+        <li>
+          <a href="#" class="desktop-item">Proyectos</a>
+          <input type="checkbox" id="showMega">
+          <label for="showMega" class="mobile-item">Mega Menu</label>
+          <div class="mega-box">
+            <div class="content">
+              <div class="row">
+                <img src="img/Logo ISC/logo_tesci1.jpg" alt="img_logo">
+              </div>
+              <div class="row">
+                <header>Instrumentaciones</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+              <div class="row">
+                <header>Productividad</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+              <div class="row">
+                <header>Proyectos</header>
+                <ul class="mega-links">
+                  <li><a href="#">Opci&oacute;n 1</a></li>
+                  <li><a href="#">Opci&oacute;n 2</a></li>
+                  <li><a href="#">Opci&oacute;n 3</a></li>
+                  <li><a href="#">Opci&oacute;n 4</a></li>
+                </ul>
+              </div>
+
+              <div class="row">
+                <header>S. M&eacute;dico</header>
+                <ul class="mega-links">
+                  <li><a href="#">Site Seal</a></li>
+                  <li><a href="#">VPS Hosting</a></li>
+                  <li><a href="#">Privacy Seal</a></li>
+                  <li><a href="#">Website design</a></li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </li>
+        <li><a href="#">Iniciar</a></li>-->
+
+      </ul>
+      <label for="menu-btn" class="btn menu-btn"><i class="fas fa-bars"></i></label>
+    </div>
+  </nav>
+
+  
+
+</header> 
+
+<body>
+<br>
+
+<!-- time line-->
+
+<style>
+    h2 {
+      background: linear-gradient(to right, orange, blue);
+      -webkit-background-clip: text;
+      color: transparent;
+      text-align: center;
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container my-5">
+    <h2>Planta Docente</h2>
+
+    <div class="row row-cols-1 row-cols-md-4 g-4">
+      <!-- Docente 1 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente1.jpg" class="card-img-top" alt="Docente 1">
+          <div class="card-body">
+            <h5 class="card-title">Prof. Jos&eacute; Luis Camacho Campero</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 2 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente2.jpg" class="card-img-top" alt="Docente 2">
+          <div class="card-body">
+            <h5 class="card-title">Ing. Marco Hern&aacute;ndez</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 3 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente3.jpg" class="card-img-top" alt="Docente 3">
+          <div class="card-body">
+            <h5 class="card-title">Mtra. Laura Medina</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 4 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente4.jpg" class="card-img-top" alt="Docente 4">
+          <div class="card-body">
+            <h5 class="card-title">Dr. Jos&eacute; Ram&iacute;rez</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal4">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+  
+
+  	  <!-- Docente 5 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente5.jpg" class="card-img-top" alt="Docente 5">
+          <div class="card-body">
+            <h5 class="card-title">Esteban Sanchez Escarriola</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 6 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente6.jpg" class="card-img-top" alt="Docente 6">
+          <div class="card-body">
+            <h5 class="card-title">Luis Gerardo Ortega Ortiz</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal6">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 7 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente6.jpg" class="card-img-top" alt="Docente 7">
+          <div class="card-body">
+            <h5 class="card-title">Jos&eacute; Juan Santana Ortiz</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal6">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 8 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente8.jpg" class="card-img-top" alt="Docente 8">
+          <div class="card-body">
+            <h5 class="card-title">Israel Vilchis Ruiz</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal8">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 9 -->
+      <div class="col">
+        <div class="card h-100">  
+          <img src="img/docente9.jpg" class="card-img-top" alt="Docente 9">
+          <div class="card-body">
+            <h5 class="card-title">Elva Bernal Rodriguez</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal9">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 10 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente10.jpg" class="card-img-top" alt="Docente 10">
+          <div class="card-body">
+            <h5 class="card-title">Alfredo Valle Henand&eacute;z</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal10">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 11 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente11.jpg" class="card-img-top" alt="Docente 11">
+          <div class="card-body">
+            <h5 class="card-title">Enrique Hern&aacute;ndez Rodr&iacute;guez</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal11">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 12 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente12.jpg" class="card-img-top" alt="Docente 12">
+          <div class="card-body">
+            <h5 class="card-title">Alejandro Rafael Ram&iacute;rez Zavala</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal12">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!--Planta docente del turno matutino-->
+
+      <!-- Docente 13 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente13.jpg" class="card-img-top" alt="Docente 13">
+          <div class="card-body">
+            <h5 class="card-title">Ing. Marcos Salinas Badillo</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal13">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 14 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente14.jpg" class="card-img-top" alt="Docente 14">
+          <div class="card-body">
+            <h5 class="card-title">Lic. Luis Antonio S&aacute;nchez Reynoso</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal14">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 15 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente15.jpg" class="card-img-top" alt="Docente 15">
+          <div class="card-body">
+            <h5 class="card-title">Mtra. Arriaga Sierra Teresita del Ni&ntilde;o Jes&uacute;s</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal15">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 16 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente16.jpg" class="card-img-top" alt="Docente 16">
+          <div class="card-body">
+            <h5 class="card-title">M. en S.T.R Oscar Olivares L&oacute;pez</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal16">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 17 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente17.jpg" class="card-img-top" alt="Docente 17">
+          <div class="card-body">
+            <h5 class="card-title">M.T.I Cristhoper Aaron Rico Fonseca</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal17">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 18 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente18.jpg" class="card-img-top" alt="Docente 18">
+          <div class="card-body">
+            <h5 class="card-title">M. en TI Edith Flores Hen&aacute;dez </h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal18">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 19 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente19.jpg" class="card-img-top" alt="Docente 19">
+          <div class="card-body">
+            <h5 class="card-title">Lic. Elizabeth Bravo G&oacute;mez</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal19">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 20 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente20.jpg" class="card-img-top" alt="Docente 20">
+          <div class="card-body">
+            <h5 class="card-title">Sof&iacute;a G&oacute;mez Ortiz</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal20">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+      
+
+      <!-- Docente 21 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente21.jpg" class="card-img-top" alt="Docente 21">
+          <div class="card-body">
+            <h5 class="card-title">Brian Antonio Mej&iacute; D&iacute;az</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal21">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Docente 22 -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/docente22.jpg" class="card-img-top" alt="Docente 22">
+          <div class="card-body">
+            <h5 class="card-title">Fernando Ren&eacute; Barbosa</h5>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal22">Ver Sinopsis</button>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+
+  <!-- Modal Docente 1 -->
+  <div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Prof. Jos&eacute; Luis Camacho Campero </h5>
+        <p>
+        	Docente de tiempo completo adscrito a la carrera de Ingenier&iacute;a en Sistemas Computacionales (ISC) en el Tecnol&oacute;gico de Estudios Superiores de Cuautitl&aacute;n Izcalli (TESCI), con s&oacute;lida experiencia en la ense&ntilde;anza, desarrollo e implementaci&oacute;n de soluciones tecnol&oacute;gicas orientadas tanto al &aacute;mbito acad&eacute;mico como empresarial.
+
+			Cuenta con certificaciones reconocidas en Oracle Workshop 1 y 2, PostgreSQL nivel medio, Cisco, entre otras m&aacute;s, que respaldan su especializaci&oacute;n en el desarrollo de aplicaciones web utilizando frameworks para front-end y back-end, as&iacute; como tecnolog&iacute;as emergentes. En su pr&aacute;ctica docente, integra metodolog&iacute;as actualizadas que fortalecen el aprendizaje aplicado a la resoluci&oacute;n de problemas reales.
+
+			Su actividad acad&eacute;mica incluye la autor&iacute;a de cap&iacute;tulos de libros y art&iacute;culos cient&iacute;ficos publicados en revistas indexadas, arbitradas e internacionales, contribuyendo al avance del conocimiento en las Tecnolog&iacute;as de la Informaci&oacute;n. Adem&aacute;s, ha participado en diversos congresos, fortaleciendo redes de colaboraci&oacute;n acad&eacute;mica.
+
+			En el &aacute;mbito pr&aacute;ctico, ha liderado proyectos de rob&oacute;tica educativa, obteniendo resultados destacados en competencias acad&eacute;micas e impulsando la innovaci&oacute;n en la ense&ntilde;anza de la programaci&oacute;n. Ha colaborado en el dise&ntilde;o y actualizaci&oacute;n de programas acad&eacute;micos de posgrado y especialidad en el &aacute;rea de desarrollo web, contribuyendo a la formaci&oacute;n de profesionistas altamente competitivos para los retos de la industria 4.0.
+		</p>
+        <button class="btn btn-success" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 2 -->
+  <div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Ing. Marco Hern&aacute;ndez</h5>
+        <p>Experto en redes y telecomunicaciones con 15 a&ntilde;os de experiencia en educaci&oacute;n tecnol&oacute;gica.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 3 -->
+  <div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Mtra. Laura Medina</h5>
+        <p>Dise&ntilde;adora de experiencias web con enfoque accesible e inclusi&oacute;n digital en comunidades vulnerables.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 4 -->
+  <div class="modal fade" id="modal4" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Dr. Jos&eacute; Ram&iacute;rez</h5>
+        <p>Investigador en rob&oacute;tica educativa y profesor de tiempo completo en la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 5 -->
+  <div class="modal fade" id="modal5" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Esteban S&aacute;nchez Escarriola</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 6 -->
+  <div class="modal fade" id="modal6" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Luis Gerardo Ortega Ortiz</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 7 -->
+  <div class="modal fade" id="modal7" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Jos&eacute; Juan Santana Ortiz</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 8 -->
+  <div class="modal fade" id="modal8" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Israel Vilchis Ruiz</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+   <!-- Modal Docente 9 -->
+  <div class="modal fade" id="modal9" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Elva Bernal Rodr&iacute;guez</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 10 -->
+  <div class="modal fade" id="modal10" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Alfredo Valle Hen&aacute;ndez</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 11 -->
+  <div class="modal fade" id="modal11" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Enrique Hern&aacute;ndez Rodr&iacute;guez</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 12 -->
+  <div class="modal fade" id="modal12" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Alejandro Rafael Ram&iacute;rez Zavala</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 13 -->
+  <div class="modal fade" id="modal13" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Ing.Marcos Salinas Badillo</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 14 -->
+  <div class="modal fade" id="modal14" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Lic. Luis Antonio S&aacute;nchez Reynoso</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 15 -->
+  <div class="modal fade" id="modal15" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Mtra. Arriaga Sierra Teresita del Ni&ntilde;o Jses&uacute;s</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Docente 16 -->
+  <div class="modal fade" id="modal16" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>M. en S.T.R Oscar Olivares L&oacute;pez</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+<!-- Modal Docente 17 -->
+  <div class="modal fade" id="modal17" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>M.T.I Cristhoper Aaron Rico Fonseca</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+  
+<!-- Modal Docente 18 -->
+  <div class="modal fade" id="modal18" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>M. en TI Edith Flores Hen&aacute;dez</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Modal Docente 19 -->
+  <div class="modal fade" id="modal19" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Lic. Elizabeth Bravo G&oacute;mez</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 20 -->
+  <div class="modal fade" id="modal20" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Sof&iacute;a G&oacute;mez Ortiz</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Docente 21 -->
+  <div class="modal fade" id="modal21" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Brian Antonio Mej&iacute; D&iacute;az</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+
+<!-- Modal Docente 22 -->
+  <div class="modal fade" id="modal22" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content p-4">
+        <h5>Fernando Ren&eacute; Barbosa</h5>
+        <p>Profesor de la carrera de ISC.</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+ 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+<footer class="bg-primary text-white py-4 mt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Sección 1: Logotipo -->
+      <div class="col-md-4 mb-3 mb-md-0 d-flex flex-column align-items-center align-items-md-start">
+        <img src="./img/Logo ISC/logoSinFondo.png" alt="Logotipo ISC" width="100" class="mb-2">
+        <p class="mb-0">Ingenier&iacute;a en Sistemas Computacionales</p>
+      </div>
+
+      <!-- Sección 2: Enlaces de navegación -->
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="text-uppercase mb-3">Navegaci&oacute;n</h5>
+        <ul class="list-unstyled">
+          <li><a href="#inicio" class="text-white text-decoration-none">Inicio</a></li>
+          <li><a href="#oferta" class="text-white text-decoration-none">Oferta Acad&eacute;mica</a></li>
+          <li><a href="#galeria" class="text-white text-decoration-none">Galer&iacute;a</a></li>
+          <li><a href="#contacto" class="text-white text-decoration-none">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Sección 3: Redes sociales y derechos -->
+      <div class="col-md-4 text-center text-md-start">
+        <h5 class="text-uppercase mb-3">S&iacute;guenos</h5>
+        <a href="https://www.facebook.com/share/1NwDHj1yHE/" target="_blank" class="text-white me-2 text-decoration-none"><i class="fab fa-facebook"></i> Facebook</a>
+        <a href="https://www.instagram.com/comunidad.tesci/?hl=en" target="_blank" class="text-white me-2 text-decoration-none"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="https://youtube.com/@comunidadtesci?si=gtREacFc-z__Apnc" target="_blank" class="text-white text-decoration-none"><i class="fab fa-youtube"></i> YouTube</a>
+        <p class="mt-3 mb-0">&copy; 2025 ISC || TESCI || Docente y alumnos desarrolladores. All rights reserved.</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+<!-- fin footer-->
+
+
+
+
+
+
+  <!-- jQuery -->
+
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script type="javascript"></script>
+  <script scr="js/bootstrap.bundle.min.js"></script> 
+
+
+
+</body>
+</html>
+
